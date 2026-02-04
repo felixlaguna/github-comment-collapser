@@ -1,0 +1,136 @@
+/* GitHub Comment Collapser Styles */
+
+.ghcc-collapsed {
+  opacity: 0.7;
+}
+
+.ghcc-collapsed-wrapper {
+  width: 100%;
+}
+
+.ghcc-collapsed-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 6px;
+  margin: 8px 0;
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.ghcc-collapsed-header-review {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  font-size: 12px;
+  padding: 6px 10px;
+}
+
+.ghcc-collapsed-text {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Toggle button (used in collapsed header) */
+.ghcc-toggle-btn,
+.ghcc-expand-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+}
+
+.ghcc-toggle-btn:hover,
+.ghcc-expand-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: scale(1.05);
+}
+
+.ghcc-toggle-btn:active,
+.ghcc-expand-btn:active {
+  transform: scale(0.95);
+}
+
+/* Collapse button (used when comment is expanded) */
+.ghcc-collapse-btn-wrapper {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  padding: 4px 10px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  margin-left: 8px;
+  flex-shrink: 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.ghcc-collapse-btn-wrapper:hover {
+  transform: scale(1.05);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+}
+
+.ghcc-collapse-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Global toggle button */
+.ghcc-global-toggle-container {
+  margin: 10px 0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.ghcc-global-toggle {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ghcc-global-toggle:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.ghcc-global-toggle:active {
+  transform: translateY(0);
+}
+
+/* Animation for expanding/collapsing */
+.ghcc-collapsed .comment-body,
+.ghcc-collapsed .markdown-body {
+  transition: display 0.3s ease;
+}

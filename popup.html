@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Comment Collapser</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>👁️ GitHub Comment Collapser</h1>
+      <p class="subtitle">Auto-collapse comments from specific users</p>
+    </div>
+
+    <div class="add-user-section">
+      <div class="input-group">
+        <input
+          type="text"
+          id="usernameInput"
+          placeholder="Enter GitHub username..."
+          autocomplete="off"
+        >
+        <button id="addBtn" class="btn-primary">Add</button>
+      </div>
+      <p class="hint">Don't include the @ symbol</p>
+    </div>
+
+    <div class="users-section">
+      <div class="section-header">
+        <h2>Collapsed Users (<span id="userCount">0</span>)</h2>
+        <button id="clearAllBtn" class="btn-secondary">Clear All</button>
+      </div>
+
+      <div id="usersList" class="users-list">
+        <div class="empty-state">
+          <div class="empty-icon">📭</div>
+          <p>No users added yet</p>
+          <p class="empty-hint">Add a username above to start collapsing their comments</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>Changes apply automatically on GitHub pages</p>
+      <button id="reloadBtn" class="btn-small">Reload Active Tab</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
